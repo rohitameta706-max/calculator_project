@@ -1,0 +1,37 @@
+body{
+    background-color: #D97D55;
+}
+
+.grid-container {
+    align-items: center;
+    width:400px;
+    height: 500px;
+  display: grid;
+  border: 6PX SOLID white;
+
+  grid-template-columns: auto auto auto auto;
+  gap: 10px;
+  background-color: #412B6B;
+  padding: 10px;
+  border-radius: 5%;
+ 
+}
+.grid-container > div {
+  background-color: #f1f1f1;
+  color: #000;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+  border-radius: 4%;
+   border: 2px solid yellowgreen ;
+}
+
+.screen {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    border: 10px solid white;
+}
+
+.item1 {
+  color: #D97D55;
+}
